@@ -114,7 +114,13 @@ rotates the pool on 429. See `PATCH.md` for the exact change.
 
 ## Credits & license
 
-- [modlens](https://github.com/liustack/modlens) by liustack — this project
-  only wraps it; the patch modifies installed modlens code and is not endorsed
-  by upstream.
-- Scripts and docs in this repo: MIT (see `LICENSE`).
+- **[modlens](https://github.com/liustack/modlens)** by **Leon Liu (liustack)**
+  — the vision engine this project wraps and patches. MIT licensed
+  (Copyright © 2026 Leon Liu), see [`LICENSE.modlens`](LICENSE.modlens).
+  The patch hunks in this repo are a derivative modification of modlens
+  source and carry its MIT notice as required.
+- This project is **not endorsed by upstream** — it is an independent utility
+  that depends on modlens.
+- Our own scripts and docs: MIT (see [`LICENSE`](LICENSE)).
+- Full attribution: [`ACKNOWLEDGMENTS.md`](ACKNOWLEDGMENTS.md) — please star
+  the upstream project, the real work lives there.

@@ -1,5 +1,11 @@
 # The engine patch
 
+> **License note:** the patched code is modlens source
+> (Copyright © 2026 Leon Liu / liustack, MIT). These hunks are a derivative
+> modification of it and are distributed under modlens's MIT license with its
+> notice retained — see [`LICENSE.modlens`](LICENSE.modlens) and
+> [`ACKNOWLEDGMENTS.md`](ACKNOWLEDGMENTS.md).
+
 Target file (inside the installed modlens package):
 
 ```
