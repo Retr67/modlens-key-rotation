@@ -1,0 +1,9 @@
+# never commit secrets
+*.key
+*.pem
+.env
+
+# local test artifacts
+test-image*.png
+*.json
+!package.json
